@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/static/css/main.b1c8242a.css",
+    "main.js": "/static/js/main.5ba20c8b.js",
+    "static/js/453.f19604c8.chunk.js": "/static/js/453.f19604c8.chunk.js",
+    "static/media/img6.png": "/static/media/img6.4f024eea0ccaf57b9fe2.png",
+    "static/media/img3.png": "/static/media/img3.7c2554ca43a587cd3151.png",
+    "static/media/payglobal-logo.png": "/static/media/payglobal-logo.94c04fc81fcca9d498d3.png",
+    "static/media/payglobal-logo-light.png": "/static/media/payglobal-logo-light.53330d10cf45e93f8da8.png",
+    "index.html": "/index.html",
+    "main.b1c8242a.css.map": "/static/css/main.b1c8242a.css.map",
+    "main.5ba20c8b.js.map": "/static/js/main.5ba20c8b.js.map",
+    "453.f19604c8.chunk.js.map": "/static/js/453.f19604c8.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b1c8242a.css",
+    "static/js/main.5ba20c8b.js"
+  ]
+}
